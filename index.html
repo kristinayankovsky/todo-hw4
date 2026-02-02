@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kristina Yankovsky">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="icon" type="image/jpg" href="/images/todo_logo.jpg">
+</head>
+<body>
+    
+<div class="container">
+
+    <!-- register section -->
+    <div id="registerSection">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <input type="text" id="regUsername" placeholder="username" required>
+        <input type="password" id="regPassword" placeholder="password" required>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <!-- login section -->
+    <div id="loginSection">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" id="loginUsername" placeholder="username" required>
+        <input type="password" id="loginPassword" placeholder="password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <!-- todo section  -->
+    <div id="todoSection" hidden>
+      <h2>Your To-Dos</h2>
+
+      <!-- add todo form -->
+      <form id="todoForm">
+        <input type="text" id="todoTitle" placeholder="title" required>
+        <input type="text" id="todoDesc" placeholder="description">
+        <button type="submit">Add To-Do</button>
+      </form>
+
+      <!-- todo list -->
+      <ul id="todoList"></ul>
+
+      <!-- logout button -->
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+  </div>
+
+  <!-- link to javascript -->
+  <script src="app.js"></script>
+
+</body>
+</html>
